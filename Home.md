@@ -1,3 +1,3 @@
 Welcome to the NUMmodel wiki!
 
-[Arbitrary Link Text](Wiki Page Name)
+[Compiling instructions](Installing-the-NUM-model)
