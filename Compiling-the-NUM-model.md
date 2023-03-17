@@ -11,15 +11,15 @@ Requirements:
 
 3. Move to the directory of the Fortran folder: cd ____________
 
-4. Execute the run.bat by just typing: run
+4. Execute the run.bat by just typing: 'run'
 
 5.	Dealing with error messages:
 
      -	Depending on the operation system these changes may be needed to be done in the run.bat file (in the Fortran folder of the NUM model):
        
-        - change rm to del
+        - change 'rm' to 'del'
 
-        - change mv to move
+        - change 'mv' to 'move'
 
       -	close both MATLAB and mingw-w64 and do the process again
 
