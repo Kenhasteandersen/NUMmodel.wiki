@@ -11,6 +11,32 @@ Indices:
 * `ixStart` and `ixEnd`. The start and end index of each group into the state vector.
 
 Masses:
-* `m`. The masses of all groups in the state vector, including the nutrients (with zero mass).
+* `m`. The geometric mean masses of all groups in the state vector, including the nutrients (with zero mass).
+* `mLower` and `mUpper`. The smallest and largest mass of each size group.
+* `mDelta`. The width of the size bin: mDelta = mUpper - mLower.
+
+Description of nutrients:
+* `nameNutrientsLong`. Long name.
+* `nameNutrientsShort`. Short name (for plot legends).
+* `nameNutrientsUnits`. Units for plotting.
+* `colNutrients`. RGB colour for plotting.
+
+Description of size spectrum groups:
+* `typeGroups`. A unique number of each size spectrum group. See top of NUMmodel.f90 for a description of the numbers.
+* `nameGroup`. Text name.
+* `colGroup`. An RGB colour of the group for plotting
+
+Description of models:
+* `nameModel`. Name of the model (chemostat, water column, or global).
+* `tEnd`. End time (days).
+* `tSave`. How often to save the output (days).
+* `u0`. The initial value for the state vector
+* `umin`. The minimum value of the state vector (used for global and water column runs).
+
+For chemostat:
+* `d`. Mixing rates (1/days).
+* `L`. Light level.
+* `widthProductiveLayer`. Thickness of the productive layer. Used to calculate biomasses and production per m2.
+
 
 
