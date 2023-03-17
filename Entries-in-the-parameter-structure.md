@@ -1,3 +1,4 @@
+Numbers:
 * `n`. Number of groups in the state vector (all nutrients and biomass groups).
 * `nNutrients`. Number of nutrient groups. Includes N, DOC, and possibly Si.
 * `nGroups`. Number of size spectrum groups, e.g., generalists, each copepod population, etc.
