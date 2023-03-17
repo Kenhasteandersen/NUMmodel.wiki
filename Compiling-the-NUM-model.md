@@ -15,7 +15,7 @@ Requirements:
 
 5.	Dealing with error messages:
 
-     -	Depending on the operation system these changes may be needed to be done in the run.bat file (in the Fortran folder):
+     -	Depending on the operation system these changes may be needed to be done in the run.bat file (in the Fortran folder of the NUM model):
        
         - change rm to del
 
