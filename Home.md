@@ -1,1 +1,5 @@
-Welcome to the NUMmodel wiki!
+Welcome to the NUMmodel wiki! Please edit with updates.
+
+[Compiling instructions](Compiling-the-NUM-model)
+
+[Description of the parameter structure](Entries-in-the-parameter-structure)
