@@ -5,9 +5,12 @@ This pages describes the entries in the simulation structure. The entries depend
  * `B`: The biomass of all size spectrum groups in mu gC/l. The indices are (n are the number of size groups): (time, n) for the chemostat, (z, n, time) for the water column, and (x,y,z,n,time) for global.
  * `u`: The state vector (nutrients and biomasses combined). Only for chemostat.
  * `rates`: A structure showing the rates of all size classes in the last time step (only chemostat).
+ * `Bgroup`: The biomass of each group as a function of time (only chemostat).
 
 ### Specification of the simulation:
  * `p`: The parameter structure used for the simulation
+ * `t`: The time steps where the output is given (days).
  * `L`: The light
  * `T`: The temperature (Celcius)
- * 
+ * `x`, `y`, `z`, `dznom`, `bathy`: The x, y, z coordinates, the thickness of each layer, and the bottom bathymetry (only water column and global).
+
