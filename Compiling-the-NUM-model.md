@@ -15,11 +15,13 @@ Requirements:
 
 4. In the Visual Studio Code install the following extensions: C/C++, Modern Fortran, Code Runner
 
-5. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) and go to the NUMmodel directory (cd ...) 
+5. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) 
 
-6. Write: cmake . -G “MinGW Makefiles”
+6. Go to the NUMmodel directory (cd ...) 
 
-7. Write: nmake install
+7. Write: cmake . -G “MinGW Makefiles”
+
+8. Write: nmake install
 
 ## Mac
 
