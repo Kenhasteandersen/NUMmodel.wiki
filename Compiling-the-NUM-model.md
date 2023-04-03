@@ -7,7 +7,7 @@ Requirements:
 
 1. Download tdm64-gcc- ... .exe from: https://jmeubank.github.io/tdm-gcc/download/ 
 
-Important --> Make sure to install “all-packages” (not the default option)
+    Important --> Make sure to install “all-packages” (not the default option)
 
 2. Install Visual Studio Code from: https://code.visualstudio.com/
 
