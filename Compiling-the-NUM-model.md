@@ -5,24 +5,21 @@ Requirements:
 
 ## Windows
 
-1. Download/ install mingw-w64: https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download
+1. Download tdm64-gcc- ... .exe from: https://jmeubank.github.io/tdm-gcc/download/ 
 
-2. Open the ming-w64 Windows Batch File
+Important --> Make sure to install “all-packages” (not the default option)
 
-3. Move to the directory of the Fortran folder: cd ____________
+2. Install Visual Studio Code from: https://code.visualstudio.com/
 
-4. Execute the run.bat by just typing: 'run'
+3. Install Visual Studio Build Tools from: https://visualstudio.microsoft.com/downloads/
 
-5.	Dealing with error messages:
+4. In the Visual Studio Code install the following extensions: C/C++, Modern Fortran, Code Runner
 
-     -	Depending on the operation system these changes may be needed to be done in the run.bat file (in the Fortran folder of the NUM model):
-       
-        - change 'rm' to 'del'
+5. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) and go to the NUMmodel directory (cd ...) 
 
-        - change 'mv' to 'move'
+6. Write: cmake . -G “MinGW Makefiles”
 
-      -	close both MATLAB and mingw-w64 and do the process again
-
+7. Write: nmake install
 
 ## Mac
 
