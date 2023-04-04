@@ -1,7 +1,7 @@
 Requirements:
  - A new version of matlab
  - A fortran compiler
- - make
+ - cmake and make
 
 ## Windows
 
@@ -9,19 +9,19 @@ Requirements:
 
     Important --> Make sure to install “all-packages” (not the default option)
 
-2. Install Visual Studio Code from: https://code.visualstudio.com/
+2. Install Visual Studio Build Tools from: https://visualstudio.microsoft.com/downloads/
 
-3. Install Visual Studio Build Tools from: https://visualstudio.microsoft.com/downloads/
+3. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) 
 
-4. In the Visual Studio Code install the following extensions: C/C++, Modern Fortran, Code Runner
+4. Go to the NUMmodel directory (cd ...) 
 
-5. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) 
+5. Write: cmake . -G “MinGW Makefiles”
 
-6. Go to the NUMmodel directory (cd ...) 
+6. Write: nmake install
 
-7. Write: cmake . -G “MinGW Makefiles”
+## Mac and Linux:
 
-8. Write: nmake install
-
-## Mac
+1. Install gfortran and cmake
+2. Open the terminal and go to the NUMmodel directory
+3. Write "cmake ." and "make install"
 
