@@ -5,18 +5,11 @@ Requirements:
 
 ## Windows
 
-1. Download tdm64-gcc- ... .exe from: https://jmeubank.github.io/tdm-gcc/download/ 
-
-    Important --> Make sure to install “all-packages” (not the default option)
-
+1. Download tdm64-gcc- ... .exe from: https://jmeubank.github.io/tdm-gcc/download/. Important --> Make sure to install “all-packages” (not the default option)
 2. Install Visual Studio Build Tools from: https://visualstudio.microsoft.com/downloads/
-
 3. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) 
-
 4. Go to the NUMmodel directory (cd ...) 
-
 5. Write: cmake . -G “MinGW Makefiles”
-
 6. Write: nmake install
 
 ## Mac and Linux:
