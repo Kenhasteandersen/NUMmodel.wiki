@@ -9,8 +9,10 @@ Requirements:
 2. Install Visual Studio Build Tools from: https://visualstudio.microsoft.com/downloads/ (you don't need the entire visual studio, just the build tools, which are found at the bottom of the page under "All Downloads" and "Tools for Visual Studio".
 3. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) 
 4. Go to the NUMmodel directory (cd ...) 
-5. Write: cmake . -G “MinGW Makefiles”
+5. Write: cmake . -G "MinGW Makefiles"
 6. Write: nmake install
+
+Note: this procedure will fail if you have any special characters in the user-name (such as accents).
 
 ## Mac and Linux:
 
