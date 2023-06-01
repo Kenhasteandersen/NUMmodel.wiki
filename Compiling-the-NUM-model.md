@@ -8,7 +8,7 @@ Requirements:
 1. Download the gfortran compiler: tdm64-gcc- ... .exe from: https://jmeubank.github.io/tdm-gcc/download/. Important --> Make sure to install “all-packages” (not the default option)
 2. Install Visual Studio Build Tools from: https://visualstudio.microsoft.com/downloads/ (you don't need the entire visual studio, just the build tools, which are found at the bottom of the page under "All Downloads" and "Tools for Visual Studio".
 3. Open the 'Developer Command Prompt for VS ...' (You can find it by typing the name in the Start-menu) 
-4. Go to the NUMmodel directory (cd ...) 
+4. Go to the NUMmodel directory (write `cd ...`, where ... is the path that ends with `\NUMmodel`) 
 5. Write: `cmake . -G "MinGW Makefiles"`
 6. Write: `nmake install`
 
