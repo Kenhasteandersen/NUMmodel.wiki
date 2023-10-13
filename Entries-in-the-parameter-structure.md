@@ -39,5 +39,9 @@ For chemostat:
 * `L`. Light level.
 * `widthProductiveLayer`. Thickness of the productive layer. Used to calculate biomasses and production per m2.
 
+For global and water column:
+* `BC_POMclosed`. Boolean variable that indicates whether the bottom BC is close or open for POM. Default: closed (true)
+* `BCvalue`. Value of bottom concentrations of nutrients
+* `BCdiffusion`. Diffusion of bottom nutrients into the water column. Set to zero for nitrogen and DOC, and to 10 m^2/day for silicate.
 
 
