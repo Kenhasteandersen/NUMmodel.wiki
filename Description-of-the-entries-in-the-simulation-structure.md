@@ -12,5 +12,7 @@ This pages describes the entries in the simulation structure. The entries depend
  * `t`: The time steps where the output is given (days).
  * `L`: The light
  * `T`: The temperature (Celcius)
+
+### Global and water columns outputs:
  * `x`, `y`, `z`, `dznom`, `bathy`: The x, y, z coordinates, the thickness of each layer, and the bottom bathymetry (only water column and global).
 
