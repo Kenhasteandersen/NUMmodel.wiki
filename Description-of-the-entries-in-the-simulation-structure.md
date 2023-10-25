@@ -6,6 +6,7 @@ This pages describes the entries in the simulation structure. The entries depend
  * `u`: The state vector (nutrients and biomasses combined). Only for chemostat.
  * `rates`: A structure showing the rates of all size classes in the last time step (only chemostat).
  * `Bgroup`: The biomass of each group as a function of time (only chemostat).
+ * `Ntot`: Total nitrogen content in each times step (g for global; g/m2 for water column)
 
 ### Specification of the simulation:
  * `p`: The parameter structure used for the simulation
@@ -13,5 +14,5 @@ This pages describes the entries in the simulation structure. The entries depend
  * `L`: The light
  * `T`: The temperature (Celcius)
  * `x`, `y`, `z`, `dznom`, `bathy`: The x, y, z coordinates, the thickness of each layer, and the bottom bathymetry (only water column and global).
- * `Ntot`: Total nitrogen content in each times step (g for global; g/m2 for water column)
+
 
