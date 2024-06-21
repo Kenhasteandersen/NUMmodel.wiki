@@ -41,7 +41,7 @@ For chemostat:
 
 For global and water column:
 * `BC_POMclosed`. Boolean variable that indicates whether the bottom BC is close or open for POM. Default: closed (true)
-* `BCvalue`. Value of bottom concentrations of nutrients
+* `BCvalue`. Value of bottom concentrations of nutrients. If equal to -1 then the bottom value of the initial condition is used as the BCvalue.
 * `BCmixing`. Mixing rate of bottom nutrients into the water column. Set to zero DOC, and to 1/365 1/day for silicate.
 
 
