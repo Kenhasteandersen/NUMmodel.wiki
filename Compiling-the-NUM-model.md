@@ -16,7 +16,9 @@ Note: this procedure will fail if you have any special characters in the user-na
 
 ## Mac and Linux:
 
-1. Install gfortran and cmake
-2. Open the terminal and go to the NUMmodel directory
-3. Write `cmake .` and `make install`
+1. Install cmake
+2a. On Intel Macs or Apple silicon macs with intel version of Matlab: download gfortran
+2b. On Apple silicon Macs with apple silicon version of Matlab: download NAG fortran compiler (note: requires license)
+3. Open the terminal and go to the NUMmodel directory
+4. Write `cmake .` and `make install`
 
