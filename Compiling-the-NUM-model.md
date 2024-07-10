@@ -3,7 +3,7 @@ Requirements:
  - A fortran compiler
  - cmake and make
 
-Once the library is complied, open matlab and go to the `NUMmodel/matlab` directly and test by running e.g. `baserunWatercolumn`.
+Once the library is complied, open matlab and go to the `NUMmodel/matlab` directory and test by running e.g. `baserunWatercolumn`.
 
 
 ## Windows
