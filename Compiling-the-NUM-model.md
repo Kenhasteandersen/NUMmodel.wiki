@@ -2,6 +2,7 @@ Requirements:
  - A new version of matlab
  - A fortran compiler
  - cmake and make
+
 Once the library is complied, open matlab and go to the `NUMmodel/matlab` directly and test by running e.g. `baserunWatercolumn`.
 
 
