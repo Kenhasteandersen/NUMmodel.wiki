@@ -17,11 +17,18 @@ Once the library is complied, open matlab and go to the `NUMmodel/matlab` direct
 
 Note: this procedure will fail if you have any special characters in the user-name (such as accents).
 
-## Mac and Linux:
+## Mac:
 
 1. Install Xcode from the App Store (in principle only the command line tools are needed, but Matlab currently cannot handle that).
 2. Install cmake (with homebrew this is just `brew install cmake`).
 3. On *Intel Macs or Apple silicon macs with intel version of Matlab*: install gfortran (`brew install gfortran`). On *Apple silicon Macs with apple silicon version of Matlab*: download NAG fortran compiler (note: requires license)
 4. Open the terminal and go to the NUMmodel directory
 5. Write `cmake .` and `make install`
+
+## Linux:
+1. Install cmake.
+2. Install gfortran.
+3. Open the terminal and go to the NUMmodel directory
+4. Write `cmake .` and `make install`
+
 
