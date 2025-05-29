@@ -21,9 +21,9 @@ Note: this procedure will fail if you have any special characters in the user-na
 
 1. Install Xcode from the App Store (in principle only the command line tools are needed, but Matlab currently cannot handle that).
 2. Install cmake (with homebrew this is just `brew install cmake`).
-3. On *Intel Macs or Apple silicon macs with intel version of Matlab*: install gfortran (`brew install gfortran`). On *Apple silicon Macs with apple silicon version of Matlab*: download NAG fortran compiler (note: requires license)
-4. Open the terminal and go to the NUMmodel directory
-5. Write `cmake .` and `make install`
+3. install gfortran (`brew install gfortran`).
+4. Close the terminal and open it again. 
+5. Go to the NUMmodel directory and write `cmake .` and `make install`
 
 ## Linux:
 1. Install cmake.
