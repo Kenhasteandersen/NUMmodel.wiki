@@ -3,7 +3,7 @@ Numbers:
 * `nNutrients`. Number of nutrient groups. Includes N, DOC, and possibly Si.
 * `nGroups`. Number of size spectrum groups, e.g., generalists, each copepod population, etc.
 
-Indices:
+Indices in the state vector "u". The state vector contains all the state variables in the order: nutrients, plankton size classes, and POM size classes. 
 * `idxN`. The index of N in the state vector (typically idxN=1).
 * `idxDOC`. The index of DOC (2)
 * `idxSi`. The index of Silicate (3)
@@ -31,7 +31,7 @@ Description of models:
 * `nameModel`. Name of the model (chemostat, water column, or global).
 * `tEnd`. End time (days).
 * `tSave`. How often to save the output (days).
-* `u0`. The initial value for the state vector
+* `u0`. The initial value for the state vector. 
 * `umin`. The minimum value of the state vector (used for global and water column runs).
 
 For chemostat:
