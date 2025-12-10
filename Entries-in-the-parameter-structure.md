@@ -9,12 +9,12 @@ Indices in the state vector `u`. The state vector contains all the state variabl
 * `idxSi`. The index of Silicate (3)
 * `idxB`. The index of the first biomass groups (nNutrients+1).
 * `ixPOM`. The group number of POM
-* `ixStart` and `ixEnd`. The start and end index of each group into the state vector.
+* `ixStart` and `ixEnd`. The start and end index of each group in the state vector.
 
 Masses:
 * `m`. The geometric mean masses of all groups in the state vector, including the nutrients (with zero mass).
 * `mLower` and `mUpper`. The smallest and largest mass of each size group.
-* `mDelta`. The width of the size bin: mDelta = mUpper - mLower.
+* `mDelta`. The width of the size bin: `mDelta = mUpper - mLower`.
 
 Description of nutrients:
 * `nameNutrientsLong`. Long name.
