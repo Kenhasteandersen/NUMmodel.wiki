@@ -27,7 +27,7 @@ Description of size spectrum groups:
 * `nameGroup`. Text name.
 * `colGroup`. An RGB colour of the group for plotting
 
-Description of models:
+Description of model and the run (time and initial conditions):
 * `nameModel`. Name of the model (chemostat, water column, or global).
 * `tEnd`. End time (days).
 * `tSave`. How often to save the output (days).
