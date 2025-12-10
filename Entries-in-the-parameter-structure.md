@@ -3,7 +3,7 @@ Numbers:
 * `nNutrients`. Number of nutrient groups. Includes N, DOC, and possibly Si.
 * `nGroups`. Number of size spectrum groups, e.g., generalists, each copepod population, etc.
 
-Indices in the state vector "u". The state vector contains all the state variables in the order: nutrients, plankton size classes, and POM size classes. 
+Indices in the state vector `u`. The state vector contains all the state variables in the order: nutrients, plankton size classes, and POM size classes. 
 * `idxN`. The index of N in the state vector (typically idxN=1).
 * `idxDOC`. The index of DOC (2)
 * `idxSi`. The index of Silicate (3)
